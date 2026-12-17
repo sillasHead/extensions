@@ -22,7 +22,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.101.0",
+    "@raycast/api": "^2.17.1",
     "@raycast/utils": "^2.2.0"
   },
   "description": "Shorten URLs using multiple services (bit.ly, cutt.ly, tinyurl, is.gd, v.gd)",

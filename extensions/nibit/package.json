@@ -108,7 +108,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.104.12",
+    "@raycast/api": "^2.17.1",
     "@raycast/utils": "^2.2.3",
     "@supabase/realtime-js": "^2.104.0",
     "tweetnacl": "^1.0.3"
