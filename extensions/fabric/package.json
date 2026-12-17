@@ -43,9 +43,9 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.92.1",
+    "@raycast/api": "^2.17.1",
     "@raycast/utils": "^1.17.0",
-    "@tiptap/html": "^2.7.2",
+    "@tiptap/html": "^3.35.2",
     "@tiptap/starter-kit": "2.7.2",
     "marked": "^15.0.7",
     "node-fetch": "^3.3.2",
@@ -55,11 +55,11 @@
     "yjs": "^13.6.23"
   },
   "devDependencies": {
-    "@raycast/eslint-config": "^1.0.11",
+    "@raycast/eslint-config": "^2.2.0",
     "@types/node": "20.8.10",
     "@types/react": "18.3.3",
     "@types/sanitize-html": "^2.13.0",
-    "eslint": "^8.57.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.3.3",
     "typescript": "^5.4.5"
   },
